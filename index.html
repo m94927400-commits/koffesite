@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Зёрна — Кофейня-пекарня в Королёве | Свежая выпечка, завтраки и пицца</title>
+  <meta
+    name="description"
+    content="Кофейня-пекарня «Зёрна» в г. Королёв, ул. Космонавта Стрекалова, 2А, стр. 2. Ремесленный хлеб, завтраки, десерты, пицца 30 см и свежесваренный кофе с 2017 года."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Кофейня-пекарня Зёрна">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V4" />
+            <path d="M12 7c-2.5 0-4.5-1.6-4.5-4 2.5 0 4.5 1.6 4.5 4Z" />
+            <path d="M12 7c2.5 0 4.5-1.6 4.5-4-2.5 0-4.5 1.6-4.5 4Z" />
+            <path d="M12 12.5c-2.8 0-5-1.7-5-4.3 2.8 0 5 1.7 5 4.3Z" />
+            <path d="M12 12.5c2.8 0 5-1.7 5-4.3-2.8 0-5 1.7-5 4.3Z" />
+            <path d="M12 18c-2.8 0-5-1.7-5-4.3 2.8 0 5 1.7 5 4.3Z" />
+            <path d="M12 18c2.8 0 5-1.7 5-4.3-2.8 0-5 1.7-5 4.3Z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Зёрна</span>
+          <span class="brand-sub">кофейня · пекарня · 2017</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Навигация по сайту">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill" id="openStatus">
+          <span class="status-dot"></span>
+          <span id="openStatusText">Открыто до 21:00</span>
+        </span>
+        <a class="phone-btn" href="tel:+79254766612">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z" />
+          </svg>
+          +7 (925) 476-66-12
+        </a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="badge">г. Королёв · с 2017 года</span>
+            <span class="badge badge-award">★ Награда «Хорошее место»</span>
+          </div>
+          <h1>Тёплая <span>кофейня-пекарня</span> на каждый день</h1>
+          <p class="hero-lead">
+            Свежий ремесленный хлеб, пышная выпечка и авторские десерты, сытные завтраки,
+            горячая пицца 30 см и ароматный кофе в уютном зале на улице Космонавта Стрекалова.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">Смотреть меню</a>
+            <a href="#contacts" class="btn btn-secondary">Адрес и график работы</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>Пн–Пт 08:00–21:00</strong>
+              <span>Сб–Вс с 09:00 до 21:00</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>Космонавта Стрекалова, 2А</strong>
+              <span>строение 2, Королёв</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>Пекарня и кухня</strong>
+              <span>Завтраки, пицца, кофе и хлеб</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-main">
+            <img src="assets/images/interior-counter.webp" alt="Витрина с выпечкой и зал кофейни-пекарни Зёрна" />
+          </div>
+          <div class="hero-photo-side-col">
+            <div class="hero-photo-side">
+              <img src="assets/images/dish-breakfast.webp" alt="Сытный завтрак с киноа, яйцами всмятку и свежими овощами" />
+            </div>
+            <div class="hero-photo-side">
+              <img src="assets/images/dish-waffles.webp" alt="Бельгийские вафли с ягодами и мороженым" />
+            </div>
+          </div>
+          <div class="hero-floating-award">
+            <img src="assets/images/award-yandex.jpg" alt="Награда Яндекс Карт Хорошее место" />
+            <div>
+              <strong>Хорошее место</strong>
+              <span>Любимое заведение гостей по версии Яндекс Карт</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-kraft" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">О заведении</span>
+            <h2>Уютное пространство с ароматом свежей выпечки</h2>
+          </div>
+          <p class="section-desc">
+            Мы работаем в Королёве с 2017 года — сюда приходят на ранний утренний кофе,
+            семейный завтрак в выходные и тёплый ужин с пиццей при мягком вечернем свете.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🥖</div>
+            <h3>Пекарня и кондитерская</h3>
+            <p>Ремесленный хлеб, румяные булочки, вафли и нежные муссовые десерты на витрине с самого открытия.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🍳</div>
+            <h3>Сытные завтраки</h3>
+            <p>Боулы с киноа и яйцами, английский завтрак, сет с лососем и авокадо, а также сладкие бельгийские вафли.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🍕</div>
+            <h3>Пицца 30 см на выбор</h3>
+            <p>9 видов пиццы — от классической Маргариты и Пепперони до Груши-горгонзолы и Пармской ветчины.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">☕</div>
+            <h3>Кофе, чай и тёплый зал</h3>
+            <p>Классический капучино, мягкий латте и листовой чай в зале с деревом, шалфейными стенами и удобными диванами.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Меню</span>
+            <h2>Что попробовать в «Зёрнах»</h2>
+          </div>
+          <p class="section-desc">
+            Выберите раздел, чтобы посмотреть позиции, вес, состав и стоимость.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Категории меню">
+          <button class="menu-tab active" type="button" role="tab" aria-selected="true" data-category="pizza">Пицца (30 см)</button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="breakfasts">Завтраки и блюда</button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="bakery">Выпечка и десерты</button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="drinks">Кофе и чай</button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="all">Всё меню</button>
+        </div>
+
+        <div class="menu-note" id="demoNotice">
+          <span aria-hidden="true">ℹ️</span>
+          <span>
+            В разделах «Завтраки и блюда» и «Выпечка и десерты» указаны демонстрационные цены — их легко заменить на актуальные в файле <code>menu-data.js</code>.
+          </span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Atmosphere -->
+    <section class="section section-dark" id="atmosphere">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Атмосфера и блюда</span>
+            <h2>Загляните к нам в гости</h2>
+          </div>
+          <p class="section-desc">
+            Нажмите на любое фото, чтобы рассмотреть интерьер зала, витрину и подачу блюд ближе.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-index="0">
+            <img src="assets/images/interior-hall.webp" alt="Основной зал кофейни с деревянными столами и зелёным диваном" />
+            <figcaption class="gallery-caption">Основной зал — дерево, тёплый свет и мягкие диваны</figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="1">
+            <img src="assets/images/interior-counter.webp" alt="Витрина пекарни и фирменная роспись стены с 2017 года" />
+            <figcaption class="gallery-caption">Витрина со свежим хлебом и роспись с эмблемой 2017 года</figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="2">
+            <img src="assets/images/interior-evening.webp" alt="Вечерняя атмосфера, пицца и салат на деревянном столе" />
+            <figcaption class="gallery-caption">Вечерний ужин — горячая пицца и салат с курицей</figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="3">
+            <img src="assets/images/dish-breakfast.webp" alt="Боул-завтрак с киноа, яйцами, оливками и овощами" />
+            <figcaption class="gallery-caption">Сытный утренний сет с киноа, яйцами всмятку и лабне</figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="4">
+            <img src="assets/images/dish-waffles.webp" alt="Бельгийские вафли с клубникой, голубикой и мороженым" />
+            <figcaption class="gallery-caption">Бельгийские вафли с ягодами и сливочным мороженым</figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="5">
+            <img src="assets/images/dish-mousse.webp" alt="Ягодный муссовый десерт в зеркальной глазури" />
+            <figcaption class="gallery-caption">Авторский ягодный муссовый десерт с малиной и голубикой</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Отзывы гостей</span>
+            <h2>Что говорят наши постоянные посетители</h2>
+          </div>
+          <p class="section-desc">
+            Реальные впечатления гостей из отзывов на Яндекс Картах.
+          </p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-list">
+            <article class="review-card">
+              <div class="review-head">
+                <div class="review-author">
+                  <strong>Галина Никонова</strong>
+                  <span>Кофеман 6 уровня · 6 января</span>
+                </div>
+                <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              </div>
+              <p class="review-text">
+                «Отличное кафе-кондитерская! Качество хлеба, выпечки и десертов — на 100 процентов!
+                Кофе, чай и т.д. — выбор большой и все очень вкусно приготовлено. Персонал — на очень высоком уровне! Всем рекомендую!»
+              </p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-head">
+                <div class="review-author">
+                  <strong>Валерия Ви</strong>
+                  <span>Кофеман 6 уровня · 28 ноября</span>
+                </div>
+                <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              </div>
+              <p class="review-text">
+                «Очень хороший выбор завтраков. Всё вкусно, порции большие и красивые.
+                Мы заказывали сытный английский завтрак и свежий сет с лососем, скрэмблом и авокадо — остались в восторге!»
+              </p>
+            </article>
+          </div>
+
+          <aside class="award-panel">
+            <img src="assets/images/award-yandex.jpg" alt="Награда Яндекс Карт Хорошее место" />
+            <h3>Награда «Хорошее место»</h3>
+            <p>
+              Отметка Яндекса, которую получают заведения с высоким рейтингом и тёплыми отзывами гостей.
+            </p>
+            <a
+              class="btn btn-primary"
+              href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0%20%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0%2C%202%D0%90%2C%20%D1%81%D1%82%D1%80.%202"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Открыть в Яндекс Картах
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section section-kraft" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Контакты и график</span>
+            <h2>Ждём вас в Королёве каждый день</h2>
+          </div>
+          <p class="section-desc">
+            Удобно заглянуть по пути утром за свежим хлебом и кофе или собраться вечером всей семьёй.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <span class="contact-label">Адрес</span>
+              <span class="contact-value" id="cafeAddress">г. Королёв, ул. Космонавта Стрекалова, 2А, стр. 2</span>
+              <div class="contact-actions">
+                <button class="social-btn" type="button" id="copyAddressBtn">Скопировать адрес</button>
+                <a
+                  class="social-btn"
+                  href="https://yandex.ru/maps/?rtext=~55.924603,37.821697&rtt=auto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Маршрут
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Телефон и мессенджеры</span>
+              <a class="contact-value" href="tel:+79254766612">+7 (925) 476-66-12</a>
+              <div class="contact-actions">
+                <a class="social-btn wa" href="https://wa.me/79254766612" target="_blank" rel="noopener noreferrer">
+                  WhatsApp
+                </a>
+                <a class="social-btn vk" href="https://vk.com/zerna_korolev" target="_blank" rel="noopener noreferrer">
+                  ВКонтакте
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Время работы</span>
+              <ul class="hours-list" id="hoursList">
+                <li data-day="1"><span>Понедельник</span><span>08:00–21:00</span></li>
+                <li data-day="2"><span>Вторник</span><span>08:00–21:00</span></li>
+                <li data-day="3"><span>Среда</span><span>08:00–21:00</span></li>
+                <li data-day="4"><span>Четверг</span><span>08:00–21:00</span></li>
+                <li data-day="5"><span>Пятница</span><span>08:00–21:00</span></li>
+                <li data-day="6"><span>Суббота</span><span>09:00–21:00</span></li>
+                <li data-day="0"><span>Воскресенье</span><span>09:00–21:00</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                class="map-frame"
+                title="Карта проезда — кофейня-пекарня Зёрна, г. Королёв"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=37.8165%2C55.9225%2C37.8270%2C55.9268&layer=mapnik&marker=55.924603%2C37.821697"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="map-footer">
+              <span>ул. Космонавта Стрекалова, 2А, стр. 2 · г. Королёв</span>
+              <a
+                href="https://yandex.ru/maps/?pt=37.821697,55.924603&z=17&l=map"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть в Яндекс Картах →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Зёрна</div>
+        <div>Кофейня-пекарня в г. Королёв · Работаем с 2017 года</div>
+      </div>
+      <div>ул. Космонавта Стрекалова, 2А, стр. 2 · +7 (925) 476-66-12</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр фотографии">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Закрыть">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Предыдущее фото">‹</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Следующее фото">›</button>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
